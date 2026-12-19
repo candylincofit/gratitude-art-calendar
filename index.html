@@ -16,8 +16,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@500;700;900&family=Noto+Sans+TC:wght@400;500;700&display=swap">
 <style>
-:root{color-scheme:light dark;--wall:light-dark(#6b1f2a,#34100f);--wall2:light-dark(#57171f,#260a0a);--ink:#f6efe4;--soft:light-dark(#ecdcc8,#d9c7b0);--gold:#e7b04a;--paper:light-dark(#fbf6ee,#f1e8da);--pink:#2a1a14}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:dark;--wall:#6b1f2a;--wall2:#57171f;--ink:#f6efe4;--soft:#ecdcc8;--gold:#e7b04a;--paper:#fbf6ee;--pink:#2a1a14}
+@media (prefers-color-scheme:dark){:root{--wall:#34100f;--wall2:#260a0a;--soft:#d9c7b0;--paper:#f1e8da}}
+html{background:#6b1f2a}
+.cal .nav button[disabled]{opacity:.45;cursor:default;-webkit-text-fill-color:#6b1f2a}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0}
 body{background:var(--wall);color:var(--ink);font:17px/1.7 "Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
