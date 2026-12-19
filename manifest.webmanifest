@@ -1,0 +1,17 @@
+{
+  "name": "感恩名畫日曆",
+  "short_name": "感恩日曆",
+  "description": "每天一句感恩的話，配一幅世界名畫與它的故事。",
+  "lang": "zh-Hant",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#6b1f2a",
+  "theme_color": "#6b1f2a",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
